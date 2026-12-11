@@ -1,9 +1,10 @@
 ---
 date: 2026-12-03T13:51:55.390Z
-lastmod: 2026-12-11T15:43:32.441Z
+lastmod: 2026-12-11T16:10:37.269Z
 tabTitle: Больница для алкоголиков в Люботине — анонимное лечение алкогольной зависимости | Umbrella Plus | От 2199 грн
 title: Больница для алкоголиков в Люботине
 description: Анонимное лечение алкогольной зависимости
+image: /img/kharkov-new/lechenie-nark-kharkiv.jpg
 imageText: Больница для алкоголиков в Люботине — анонимное лечение алкогольной зависимости
 ratingAvarage: 4.99/5
 rating: '2561'
@@ -12,7 +13,6 @@ expert: olga
 faq: alkogolism
 interestingArticleName: Чего боятся алкоголики больше всего
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/chego-boyatsya-alkogoliki-bolshe-vsego/'
-icon: /img/kharkov-new/lechenie-voenih-kharkiv.jpg
 ---
 
 ## Больница для алкоголиков в Люботине — анонимное лечение алкогольной зависимости
