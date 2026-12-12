@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-12T20:26:41.070Z
+lastmod: 2026-12-12T20:27:48.668Z
 tabTitle: 'Алкогольная амнезия: что это такое и почему возникают провалы в памяти | UmbrellaPlus'
 title: Алкогольная амнезия
 description: Провалы в памяти после алкоголя — признак поражения мозга
@@ -8,6 +8,9 @@ image: /img/blog/alkogolnaia-amnezia.jpg
 imageText: 'Алкогольная амнезия: что это такое и почему возникают провалы в памяти'
 ratingAvarage: 4.99/5
 rating: '409'
+expert: olga
+interestingArticleName: Можно ли принимать магний при похмелье
+interestingArticleLink: 'https://umbrella-plus.com.ua/blog/mozhno-li-prinimat-magniy-pri-pokhmele/'
 ---
 
 ## Алкогольная амнезия — что это такое, почему возникают провалы в памяти после алкоголя
