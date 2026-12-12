@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-12T20:26:48.162Z
+lastmod: 2026-12-12T20:27:45.128Z
 tabTitle: 'Алкогольна амнезія: що це таке і чому виникають провали в пам''яті | UmbrellaPlus'
 title: Алкогольна амнезія
 description: Провали в пам'яті після алкоголю – ознака ураження мозку
@@ -8,6 +8,9 @@ image: /img/blog/alkogolnaia-amnezia.jpg
 imageText: 'Алкогольна амнезія: що це таке і чому виникають провали в пам''яті'
 ratingAvarage: 4.99/5
 rating: '409'
+expert: olga
+interestingArticleName: Чи можна приймати магній при похміллі
+interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/chy-mozhna-pryimaty-mahnii-pry-pokhmilli/'
 ---
 
 ## Алкогольна амнезія — що це таке, чому виникають провали в пам’яті після алкоголю
