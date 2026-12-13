@@ -1,12 +1,17 @@
 ---
-tabTitle: Медсестра на дім | Umbrella Plus | От 1699 грн
+date: 2026-10-02T08:15:42.327Z
+tabTitle: Медсестра на дім | Umbrella Plus | Від 350 грн
 title: Медсестра на дім
-description: Медсестра на дім
+description: 'Крапельниці, уколи та кваліфікована медична допомога'
 image: /img/services/lech-vitamin/Kap-ot-alk-na-domy.jpg
 imageText: Медсестра на дім
 ratingAvarage: 4.99/5
 rating: '9782'
 reviewType: vit
+expert: olga
+faq: kapotalkogolya
+interestingArticleName: Вітамінні крапельниці
+interestingArticleLink: 'https://umbrella-plus.com.ua/uk/services-vitaminy/'
 show: true
 ---
 
