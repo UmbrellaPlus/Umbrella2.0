@@ -1,6 +1,7 @@
 ---
-imagepc: /img/HOMEPAGE-SLIDER/new-year/ny-pc-ua.jpg
-imagephone: /img/HOMEPAGE-SLIDER/new-year/ny-mob-ua.jpg
-link: "https://umbrella-plus.com.ua/"
-draft: true
+imagepc: /img/HOMEPAGE-SLIDER/new-year/pcua.jpg.jpg
+imagephone: /img/HOMEPAGE-SLIDER/new-year/telya.jpg.jpg
+link: 'https://umbrella-plus.com.ua/'
+draft: false
 ---
+
