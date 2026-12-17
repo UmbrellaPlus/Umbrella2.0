@@ -1,6 +1,6 @@
 ---
 date: 2026-08-01T18:24:51.145Z
-lastmod: 2026-08-02T19:15:14.656Z
+lastmod: 2026-12-17T19:33:07.820Z
 tabTitle: Детоксикація від алкоголю | Umbrella Plus | Від 2199 грн
 title: Детоксикація від алкоголю Черкаси
 description: Анонімно та цілодобово
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1241'
 reviewType: alk-2
 expert: olga
+faq: kapotalkogolya
 interestingArticleName: Ліки що викликають відразу до алкоголю
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/liky-shcho-vyklykaiut-vidrazu-do-alkoholiu/'
 ---
