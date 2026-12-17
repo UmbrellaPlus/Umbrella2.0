@@ -1,8 +1,8 @@
 ---
 date: 2026-08-01T12:56:25.978Z
-lastmod: 2026-08-01T19:32:49.077Z
-tabTitle: Быстрый и недорогой вывод из запоя Черкассы | Umbrella Plus | От 2199 грн
-title: Быстрый и недорогой вывод из запоя Черкассы
+lastmod: 2026-12-17T19:29:49.348Z
+tabTitle: Недорогой и быстрый вывод из запоя в Черкассах | Umbrella Plus | От 2199 грн
+title: Быстрый и недорогой вывод из запоя
 description: Помощь без лишней огласки
 image: /img/cherkasy/podshivka-ot-nark.jpg
 imageText: Быстрый и недорогой вывод из запоя Черкассы
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1792'
 reviewType: alk-2
 expert: kostya
+faq: vivod
 interestingArticleName: Как самостоятельно выйти из запоя
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/kak-vyyti-iz-zapoya-bez-vracha/'
 ---
