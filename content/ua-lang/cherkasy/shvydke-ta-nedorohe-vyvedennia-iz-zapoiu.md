@@ -1,7 +1,7 @@
 ---
 date: 2026-08-01T18:53:10.830Z
-lastmod: 2026-08-01T19:32:36.156Z
-tabTitle: Швидке та недороге виведення із запою Черкаси | Umbrella Plus | Від 2199 грн
+lastmod: 2026-12-17T19:29:47.528Z
+tabTitle: Недороге та швидке виведення із запою в Черкасах | Umbrella Plus | Від 2199 грн
 title: Швидке та недороге виведення з запою в Черкасах
 description: Допомога без зайвого розголосу
 image: /img/cherkasy/podshivka-ot-nark.jpg
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1792'
 reviewType: alk-2
 expert: kostya
+faq: vivod
 interestingArticleName: Як самостійно вийти із запою
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/yak-vyity-iz-zapoiu-bez-likaria/'
 ---
