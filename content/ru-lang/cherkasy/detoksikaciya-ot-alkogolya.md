@@ -1,6 +1,6 @@
 ---
 date: 2026-08-01T19:43:58.330Z
-lastmod: 2026-08-02T19:14:46.521Z
+lastmod: 2026-12-17T19:32:59.226Z
 tabTitle: Детоксикация от алкоголя Черкассы | Umbrella Plus | От 2199 грн
 title: Детоксикация от алкоголя Черкассы
 description: Анонимно и круглосуточно
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1241'
 reviewType: alk-2
 expert: olga
+faq: kapotalkogolya
 interestingArticleName: Лекарство вызывающее отвращение к алкоголю
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/lekarstvo-vyzyvayushchee-otvrashchenie-k-alkogolyu/'
 ---
