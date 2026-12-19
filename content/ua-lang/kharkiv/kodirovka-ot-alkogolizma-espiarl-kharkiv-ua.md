@@ -1,10 +1,10 @@
 ---
 date: 2025-03-02T20:47:23.247Z
-lastmod: 2026-12-16T16:40:03.936Z
+lastmod: 2026-12-19T10:36:57.940Z
 tabTitle: Кодування від алкоголізму уколом Еспераль у Харкові | Umbrella Plus | Від 8000 грн
 title: Кодування від алкоголізму уколом Еспераль у Харкові
 description: Ваш вибір на користь свободи
-image: /img/kharkov-new/kapelnica-ot-pregabalinov.jpg
+image: /img/kharkov-new/vivod-iz-zapoia-stacionar.jpg
 imageText: Кодування від алкоголізму уколом Еспераль у Харкові
 ratingAvarage: 4.99/5
 rating: '3892'
