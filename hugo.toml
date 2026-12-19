@@ -61,10 +61,25 @@ defaultContentLanguageInSubdir = false
                 weight = 10
                 identifier = 'services'
                     [[languages.ru.menus.main]]
-                        name = 'Врач на дом'
-                        pageRef = '/services-doctor'
+                        name = 'Нарколог на дом'
                         weight = 10
                         parent = 'services'
+                        identifier = 'services-doctor'
+                        [[languages.ru.menus.main]]
+                            name = 'Вывод из запоя на дому'
+                            pageRef = '/services-doctor'
+                            weiight = 10
+                            parent = 'services-doctor'
+                        [[languages.ru.menus.main]]
+                            name = 'Капельница от алкоголя на дому'
+                            pageRef = '/services/kapelnica_ot_alkogola_na_domy_umbrellaplus'
+                            weiight = 20
+                            parent = 'services-doctor'
+                        [[languages.ru.menus.main]]
+                            name = 'Капельница от наркотиков на дому'
+                            pageRef = '/services/narkolog.md'
+                            weiight = 30
+                            parent = 'services-doctor'
                     [[languages.ru.menus.main]]
                         name = 'Медсеcтра на дом'
                         pageRef = '/services-sister'
@@ -207,11 +222,26 @@ defaultContentLanguageInSubdir = false
                 pageRef = '/services'
                 weight = 10
             identifier = 'services'
-                [[languages.uk.menus.main]] 
-                    name = 'Лікар на дім' 
-                    pageRef = '/services-doctor' 
-                    weight = 10 
-                    parent = 'services' 
+                    [[languages.uk.menus.main]]
+                        name = 'Нарколог на дім'
+                        weight = 10
+                        parent = 'services'
+                        identifier = 'services-doctor'
+                        [[languages.uk.menus.main]]
+                            name = 'Виведення із запою вдома'
+                            pageRef = '/services/Vivod-iz-zapoia-na-domy-UmbrellaPlus-ua.md'
+                            weiight = 10
+                            parent = 'services-doctor'
+                        [[languages.uk.menus.main]]
+                            name = 'Крапельниця від алкоголю вдома'
+                            pageRef = '/services/Kapelnica_ot_alkogola_na_domy_umbrellaplus-ua.md'
+                            weiight = 20
+                            parent = 'services-doctor'
+                        [[languages.uk.menus.main]]
+                            name = 'Крапельниця від наркотиків вдома'
+                            pageRef = '/services/narkolog-ua.md'
+                            weiight = 30
+                            parent = 'services-doctor'
                 [[languages.uk.menus.main]] 
                     name = 'Медсеcтра додому' 
                     pageRef = '/services-sister' 

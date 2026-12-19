@@ -1,0 +1,22 @@
+
+<li>
+  <a href="{{ .URL }}">
+    {{ .Name }}
+
+    {{ if .HasChildren }}
+      <img
+        src="/img/header-preheader/down-arrow.png"
+        alt="down-arrow"
+        style="width: 15px; vertical-align: middle"
+      />
+    {{ end }}
+  </a>
+
+  {{ if .HasChildren }}
+    <ul>
+      {{ range .Children }}
+        {{ partial "header-menu-items.html" . }}
+      {{ end }}
+    </ul>
+  {{ end }}
+</li>

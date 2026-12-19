@@ -1,71 +1,43 @@
 <header>
   <nav>
-    {{ range site.Home.AllTranslations }}
-    {{ if eq .Language.Lang site.Language.Lang }}
+    {{ range site.Home.AllTranslations }} {{ if eq .Language.Lang
+    site.Language.Lang }}
     <a href="{{ .RelPermalink }}">
       <img src="/img/header-preheader/logo.webp" alt="Logo" />
     </a>
-    {{ end }}
-    {{ end }}
+    {{ end }} {{ end }}
 
     <ul class="language-switcher">
-      {{ range site.Home.AllTranslations }}
-      {{ if eq .Language.Lang site.Language.Lang }}
+      {{ range site.Home.AllTranslations }} {{ if eq .Language.Lang
+      site.Language.Lang }}
       <li>
         <a>
           {{ .Language.LanguageName }}
           <img
-                  src="/img/header-preheader/down-arrow.png"
-                  alt="down-arrow"
-                  style="width: 15px; vertical-align: middle"
+            src="/img/header-preheader/down-arrow.png"
+            alt="down-arrow"
+            style="width: 15px; vertical-align: middle"
           />
         </a>
       </li>
-      {{ end }}
-      {{ end }}
-      {{ range site.Home.AllTranslations }}
-      {{ if ne .Language.Lang site.Language.Lang }}
+      {{ end }} {{ end }} {{ range site.Home.AllTranslations }} {{ if ne
+      .Language.Lang site.Language.Lang }}
       <li>
         <a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>
       </li>
-      {{ end }}
-      {{ end }}
+      {{ end }} {{ end }}
     </ul>
 
     <a href="https://t.me/umbrellaplus" class="telegram-header">
       <img src="/img/header-preheader/telegram.avif" alt="Telegram" />
     </a>
-        <a href="viber://add?number=380500216957" class="telegram-header">
+    <a href="viber://add?number=380500216957" class="telegram-header">
       <img src="/img/header-preheader/viber.avif" alt="Viber" />
     </a>
 
     <ul id="nav-links">
-      {{ range site.Menus.main }}
-      <li>
-        <a href="{{ .URL }}"
-           {{ if or (eq .Identifier "filials") (eq .Identifier "services") (eq .Identifier "extra") }}
-        id="{{ .Identifier }}"
-        onclick="event.preventDefault();"
-        {{ end }}>
-        {{ .Name }}
-        {{ if .HasChildren }}
-        <img
-                src="/img/header-preheader/down-arrow.png"
-                alt="down-arrow"
-                style="width: 15px; vertical-align: middle"
-        />
-        {{ end }}
-        </a>
-
-        {{ if .HasChildren }}
-        <ul id="{{ .Identifier }}-list">
-          {{ range .Children }}
-          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
-          {{ end }}
-        </ul>
-        {{ end }}
-      </li>
-      {{ end }}
+      {{ range site.Menus.main }} {{partial "header-menu-items.html" .}} {{ end
+      }}
     </ul>
 
     <div id="hamburger">
@@ -75,3 +47,26 @@
     </div>
   </nav>
 </header>
+
+<script type="module">
+  document.addEventListener("DOMContentLoaded", function () {
+    const navLinks = document.querySelector("#nav-links");
+
+    if (!navLinks) return;
+
+    navLinks.querySelectorAll("li").forEach(function (li) {
+        const submenu = li.querySelector(":scope > ul");
+        const link = li.querySelector(":scope > a");
+
+        if (submenu && link) {
+            link.addEventListener("click", function (event) {
+                if (window.innerWidth <= 768) {
+                    event.preventDefault();
+
+                    li.classList.toggle("active");
+                }
+            });
+        }
+    });
+});
+</script>
