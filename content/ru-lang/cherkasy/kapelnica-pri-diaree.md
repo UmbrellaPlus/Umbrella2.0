@@ -1,7 +1,7 @@
 ---
 date: 2026-08-02T07:27:25.395Z
-lastmod: 2026-08-02T21:08:00.195Z
-tabTitle: Капельница при диарее Черкассы | Umbrella Plus | От 1399 грн
+lastmod: 2026-12-20T18:55:31.578Z
+tabTitle: Капельница при диарее Черкассы | Umbrella Plus | От 2199 грн
 title: Капельница при диарее Черкассы
 description: Круглосуточная помощь при отравлении
 image: /img/cherkasy/kak-bystro-vyvesti-cheloveka-iz-zapoya-v-cherkassakh.jpg
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1262'
 reviewType: otravl
 expert: kostya
+faq: otravlenie
 interestingArticleName: Таблетки которые нельзя мешать с алкоголем
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/preparati-i-alkogol/'
 ---
