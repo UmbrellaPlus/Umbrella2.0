@@ -1,6 +1,6 @@
 ---
 date: 2026-08-02T14:32:36.472Z
-lastmod: 2026-08-03T06:42:15.547Z
+lastmod: 2026-12-20T18:17:19.087Z
 tabTitle: Капельница от отравления Черкассы | Umbrella Plus | От 2199 грн
 title: Капельница от отравления Черкассы
 description: Срочная помощь с выездом на дом
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1332'
 reviewType: otravl
 expert: olga
+faq: otravlenie
 interestingArticleName: 'Бетаргин при алкоголе: правда и мифы'
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/betargin-i-alkogol/'
 ---
