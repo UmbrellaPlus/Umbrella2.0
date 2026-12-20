@@ -1,7 +1,7 @@
 ---
 date: 2026-08-02T20:03:10.968Z
-lastmod: 2026-08-02T21:08:06.819Z
-tabTitle: Крапельниця при діареї Черкаси Umbrella Plus | Від 1399 грн
+lastmod: 2026-12-20T18:55:27.239Z
+tabTitle: Крапельниця при діареї Черкаси Umbrella Plus | Від 2199 грн
 title: Крапельниця при діареї Черкаси
 description: Цілодобова допомога при отруєнні
 image: /img/cherkasy/kak-bystro-vyvesti-cheloveka-iz-zapoya-v-cherkassakh.jpg
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1262'
 reviewType: otravl
 expert: kostya
+faq: otravlenie
 interestingArticleName: Пігулки які не можна заважати з алкоголем
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/preparati-i-alkogol-ua/'
 ---
