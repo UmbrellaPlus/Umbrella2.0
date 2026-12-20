@@ -1,6 +1,6 @@
 ---
 date: 2026-03-21T19:14:26.938Z
-lastmod: 2026-12-20T17:56:11.780Z
+lastmod: 2026-12-20T17:56:40.240Z
 tabTitle: 'Капельница от алкоголя на дому в Черкассах — выезд нарколога, детоксикация и цены | Umbrella Plus | От 2199 грн'
 title: Капельница от алкоголя на дому в Черкассах
 description: Cрочный выезд нарколога на дом
@@ -11,8 +11,8 @@ rating: '2123'
 reviewType: alk-2
 expert: olga
 faq: kapotalkogolya
-interestingArticleName: Отеки после пива
-interestingArticleLink: 'https://umbrella-plus.com.ua/blog/oteki-ot-piva/'
+interestingArticleName: 'Что делать, если человек снова начинает пить, чтобы убрать дрожь и тревогу'
+interestingArticleLink: 'https://umbrella-plus.com.ua/blog/chto-delat-esli-chelovek-snova-nachinaet-pit/'
 ---
 
 ## Капельница от алкоголя на дому в Черкассах с выездом врача нарколога
