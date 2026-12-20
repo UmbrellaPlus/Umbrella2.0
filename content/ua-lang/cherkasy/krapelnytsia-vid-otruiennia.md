@@ -1,6 +1,6 @@
 ---
 date: 2026-08-02T20:29:12.990Z
-lastmod: 2026-08-03T06:42:22.560Z
+lastmod: 2026-12-20T18:18:53.100Z
 tabTitle: Крапельниця від отруєння Черкаси Umbrella Plus | Від 2199 грн
 title: Крапельниця від отруєння Черкаси
 description: Термінова допомога з виїздом додому
@@ -10,6 +10,7 @@ ratingAvarage: 4.99/5
 rating: '1332'
 reviewType: otravl
 expert: olga
+faq: otravlenie
 interestingArticleName: 'Бетаргін при алкоголі: правда і міфи'
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/betargin-i-alkogol-ua/'
 ---
