@@ -86,6 +86,11 @@ defaultContentLanguageInSubdir = false
                             name = 'Капельница от наркотиков на дому'
                             pageRef = '/services/narkolog.md'
                             weiight = 30
+                            parent = 'services-doctor
+                        [[languages.ru.menus.main]]
+                            name = 'Вызов нарколога на дом'
+                            pageRef = '/services/narkolog'
+                            weiight = 30
                             parent = 'services-doctor'
 # МЕДСЕСТРА НА ДОМ
                     [[languages.ru.menus.main]]
