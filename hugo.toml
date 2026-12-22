@@ -74,7 +74,7 @@ defaultContentLanguageInSubdir = false
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Вывод из запоя на дому'
-                            pageRef = '/services-doctor'
+                            pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'
                             weiight = 10
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
