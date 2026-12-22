@@ -150,7 +150,7 @@
 
 ![Change Link - modify link](/xREADME_images/addMenu_2.png)
 
-4. Заменяешь ссылку в pageRef: **pageRef = '/services-doctor'** ==> **pageRef = '/pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'**. Не теряя никаких символов "'" и не убирая/добавляя абзацов, пробелов, backspace`ов.
+4. Заменяешь ссылку в **pageRef = '/services-doctor'** на **'/pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'**. Не теряя никаких символов и не убирая/добавляя абзацов, пробелов, backspace`ов.
 Затем нажимаешь commit changes. В появившемся меню нажимаешь ещё раз commit changes.
 
 ![Change Link - commit changes](/xREADME_images/addMenu_3.png)
