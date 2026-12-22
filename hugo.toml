@@ -84,13 +84,13 @@ defaultContentLanguageInSubdir = false
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Капельница от наркотиков на дому'
-                            pageRef = '/services/narkolog.md'
+                            pageRef = '/services-nark/kapelnica-ot-narkotikov-na-domu'
                             weiight = 30
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Вызов нарколога на дом'
                             pageRef = '/services/narkolog'
-                            weiight = 30
+                            weiight = 40
                             parent = 'services-doctor'
 # МЕДСЕСТРА НА ДОМ
                     [[languages.ru.menus.main]]
