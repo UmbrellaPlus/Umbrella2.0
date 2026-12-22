@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://umbrella-plus.com.ua/uk/</loc>
-    <lastmod>2026-12-20T20:16:19+00:00</lastmod>
+    <lastmod>2026-12-22T13:53:41+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-UA"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/blog/</loc>
-    <lastmod>2026-12-20T19:40:12+00:00</lastmod>
+    <lastmod>2026-12-21T20:05:04+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ru-UA"
@@ -27,6 +27,9 @@
                 hreflang="uk-UA"
                 href="https://umbrella-plus.com.ua/uk/blog/"
                 />
+  </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/blog/chomu-syly-voli-nedostatno-shchob-kynuty-pyty-abo-skorotyty-vzhyvannia-alkoholiu/</loc>
+    <lastmod>2026-12-21T20:05:04+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/blog/shvydka-dopomoha-chy-narkoloh-dodomu/</loc>
     <lastmod>2026-12-20T19:40:12+00:00</lastmod>
@@ -89,16 +92,16 @@
     <lastmod>2026-11-28T18:55:43+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/rozkoduvatysya-vid-alkoholizmu/</loc>
-    <lastmod>2026-12-10T21:09:46+00:00</lastmod>
+    <lastmod>2026-12-22T13:48:30+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/rozkoduvannya-vid-alkoholizmu/</loc>
-    <lastmod>2026-12-10T20:18:02+00:00</lastmod>
+    <lastmod>2026-12-22T13:53:41+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/pidshyvka-torpedo-vid-alkoholizmu/</loc>
-    <lastmod>2026-12-10T19:59:53+00:00</lastmod>
+    <lastmod>2026-12-22T13:22:57+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/pidshyvka-dysulfiramu-vid-alkoholizmu/</loc>
-    <lastmod>2026-12-10T19:44:40+00:00</lastmod>
+    <lastmod>2026-12-22T13:10:36+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/blog/shcho-dobre-dopomahaie-pislia-zapoiu/</loc>
     <lastmod>2026-11-23T20:33:32+00:00</lastmod>
@@ -1459,6 +1462,22 @@
     <loc>https://umbrella-plus.com.ua/uk/blog/alkogolnia-epilepsia-ua/</loc>
     <lastmod>2025-10-10T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services/kapelnica_ot_alkogola_na_domy_umbrellaplus-ua/</loc>
+    <lastmod>2025-09-26T08:39:10+00:00</lastmod>
+  </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services/</loc>
+    <lastmod>2025-09-26T08:39:10+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru-UA"
+                href="https://umbrella-plus.com.ua/services/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk-UA"
+                href="https://umbrella-plus.com.ua/uk/services/"
+                />
+  </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/kodirovka-ot-alkogola-disulfiram-kharkiv-ua/</loc>
     <lastmod>2026-12-18T19:49:22+00:00</lastmod>
   </url><url>
@@ -1578,6 +1597,9 @@
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/kapelnica_ot_alkogola_kharkiv-ua/</loc>
     <lastmod>2026-10-26T10:40:48+00:00</lastmod>
+  </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services/vivod-iz-zapoia-na-domy-umbrellaplus-ua/</loc>
+    <lastmod>2025-03-11T13:39:29+00:00</lastmod>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kharkiv/kodirovka-ot-alkogolizma-espiarl-kharkiv-ua/</loc>
     <lastmod>2026-12-20T19:44:48+00:00</lastmod>
@@ -3477,8 +3499,6 @@
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/chuguev/vivod-iz-zapoia-chygyev-ua/</loc>
   </url><url>
-    <loc>https://umbrella-plus.com.ua/uk/services/vivod-iz-zapoia-na-domy-umbrellaplus-ua/</loc>
-  </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kamianske/vivedenie-iz-zapoia-vdoma-kamanske-ua/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/zaporozie/vivod-iz-zapoia-na-domy-zaporozhye-ua/</loc>
@@ -3563,6 +3583,8 @@
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/services/vivod-iz-zapoia-umbrellaplus-ua/</loc>
   </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services/ekstrene-vytverezinnia/</loc>
+  </url><url>
     <loc>https://umbrella-plus.com.ua/uk/contacts/</loc>
     <xhtml:link
                 rel="alternate"
@@ -3627,8 +3649,6 @@
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/services/kapelnica-ot-alkogolia-umbrellaplus-ua/</loc>
   </url><url>
-    <loc>https://umbrella-plus.com.ua/uk/services/kapelnica_ot_alkogola_na_domy_umbrellaplus-ua/</loc>
-  </url><url>
     <loc>https://umbrella-plus.com.ua/uk/dnepr/kapelnica_ot_alkogola_na_domy_dnepr/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/zaporozie/kapelnica_ot_alkogola_na_domy_zaporozhye-ua/</loc>
@@ -3674,6 +3694,8 @@
     <loc>https://umbrella-plus.com.ua/uk/zaporozie/kapelnica-ot-narkotikov-zp-ua/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kiev/kap-ot-nark-kiev-ua/</loc>
+  </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services-nark/krapelnytsia-vid-narkotykiv-na-domu/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/odesa/krapelnica_vid_narkotikiv-odesa-ua/</loc>
   </url><url>
@@ -3740,18 +3762,6 @@
     <loc>https://umbrella-plus.com.ua/uk/services/lechenie-alkogolizma-voenim-ua/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/zaporozie/lechenie-alkogolizma-zp-ua/</loc>
-  </url><url>
-    <loc>https://umbrella-plus.com.ua/uk/services/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ru-UA"
-                href="https://umbrella-plus.com.ua/services/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="uk-UA"
-                href="https://umbrella-plus.com.ua/uk/services/"
-                />
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/services/lechenie-jenskogo-alkogolizma-umbrellaplus-ua/</loc>
   </url><url>

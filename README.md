@@ -136,9 +136,9 @@
 2. Внутри ты можешь добавлять неограниченное колличество вопросов и ответов на них. Один вопрос - один файл. Просто прописываешь порядковый номер файла.
 3. Затем в самой статье ты можешь выбрать тип блока FAQ, который соответствует содержанию страницы.
 
-## Добавление ссылок в меню
+## Изменение ссылок в меню
 
-1. Заходишь на гитхаб и нажимаешь на файл hugo.toml. Нажимаешь на карандаш, чтобы изменить файл. Нужно пролистать вниз, чтобы дойти до меню. Красным выделил ссылку которую будем менять.
+1. Заходишь на гитхаб Амбреллы и нажимаешь на файл hugo.toml (4-й с конца). В этом файле находится то, как сайт строит меню. Нажимаешь на карандаш, чтобы изменить файл. Нужно пролистать вниз, чтобы дойти до меню. Красным выделил ссылку которую будем менять.
 
 ![Change Link - where to find link](/xREADME_images/addMenu_0.png)
 
@@ -146,11 +146,11 @@
 
 ![Change Link - data needed from Tina](/xREADME_images/addMenu_1.png)
 
-3. Копируешь и убираешь лишнее. Ссылка должна следующим образом: ~~content/ru-lang~~/services/Vivod-iz-zapoia-UmbrellaPlus~~.md~~ -> /services/Vivod-iz-zapoia-UmbrellaPlus
+3. Копируешь и убираешь лишнее. Ссылка должна следующим образом: ~~content/ru-lang~~ /services/Vivod-iz-zapoia-UmbrellaPlus ~~.md~~ **==>** /services/Vivod-iz-zapoia-UmbrellaPlus
 
 ![Change Link - modify link](/xREADME_images/addMenu_2.png)
 
-4. Заменяешь ссылку в pageRef: **pageRef = '/services-doctor'** -> **pageRef = '/pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'**. Не теряя никаких символов "'" и не убирая/добавляя абзацов, пробелов, backspace`ов.
+4. Заменяешь ссылку в pageRef: **pageRef = '/services-doctor'** ==> **pageRef = '/pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'**. Не теряя никаких символов "'" и не убирая/добавляя абзацов, пробелов, backspace`ов.
 Затем нажимаешь commit changes. В появившемся меню нажимаешь ещё раз commit changes.
 
 ![Change Link - commit changes](/xREADME_images/addMenu_3.png)
