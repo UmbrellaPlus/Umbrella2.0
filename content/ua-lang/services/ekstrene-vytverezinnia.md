@@ -8,7 +8,7 @@ ratingAvarage: 4.99/5
 rating: '7292'
 reviewType: alk-1
 expert: kostya
-faq: kapotalkogolya
+faq: vivod
 interestingArticleName: Вихід із запою зменшенням дози алкоголю («сходинками»)
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/vyhid-iz-zapoyu-zmenshennyam-dozy-alkogolyu/'
 ---
