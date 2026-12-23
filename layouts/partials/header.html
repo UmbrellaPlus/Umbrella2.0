@@ -8,7 +8,7 @@
     {{ end }} {{ end }}
 
     <ul class="language-switcher">
-      {{ range site.Home.AllTranslations }} {{ if eq .Language.Lang
+      {{ range .AllTranslations }} {{ if eq .Language.Lang
       site.Language.Lang }}
       <li>
         <a>
@@ -20,7 +20,7 @@
           />
         </a>
       </li>
-      {{ end }} {{ end }} {{ range site.Home.AllTranslations }} {{ if ne
+      {{ end }} {{ end }} {{ range .AllTranslations }} {{ if ne
       .Language.Lang site.Language.Lang }}
       <li>
         <a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>

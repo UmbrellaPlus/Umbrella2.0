@@ -1,6 +1,7 @@
 ---
 title: О нас
 layout: menu-page
+translationKey: about
 ---
 
 # О нас

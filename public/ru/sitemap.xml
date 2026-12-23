@@ -3721,6 +3721,16 @@
     <loc>https://umbrella-plus.com.ua/chuguev/narkologicheskaia-pomosh-chygyev/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/services/lechenie-alkogolizma/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk-UA"
+                href="https://umbrella-plus.com.ua/uk/services/lechenie-alkogolizma-ua/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru-UA"
+                href="https://umbrella-plus.com.ua/services/lechenie-alkogolizma/"
+                />
   </url><url>
     <loc>https://umbrella-plus.com.ua/kiev/lechenie-alkogolizma-kiev/</loc>
   </url><url>

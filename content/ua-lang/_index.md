@@ -8,6 +8,7 @@ homeText3: Терміновий приїзд нарколога за 40 хвил
 imageDoctor: /img/main-about.jpg
 doctorName: Робулець Ольга Григоріївна
 doctorDescr: 'Провідний нарколог, специаліст з багатолітним досвідом'
+translationKey: "home"
 ---
 
 ## Допомагаємо знайти нове життя

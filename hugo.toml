@@ -69,7 +69,7 @@ defaultContentLanguageInSubdir = false
                         identifier = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Экстренное вытрезвление'
-                            pageRef = '/'
+                            pageRef = '/services/ekstrennoe-vytrezvlenie/'
                             weight = 5
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
@@ -275,7 +275,6 @@ defaultContentLanguageInSubdir = false
 # ВИТАМИННЫЕ И ВОССТАНОВИТЕЛЬНЫЕ КАПЕЛЬНИЦЫ
                     [[languages.ru.menus.main]]
                         name = 'Витаминные и восстановительные капельницы'
-                        pageRef = '/services-vitamini'
                         weight = 60
                         parent = 'services'
                         identifier = 'vitamini'
