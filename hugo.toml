@@ -70,27 +70,27 @@ defaultContentLanguageInSubdir = false
                         [[languages.ru.menus.main]]
                             name = 'Экстренное вытрезвление'
                             pageRef = '/'
-                            weiight = 5
+                            weight = 5
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Вывод из запоя на дому'
                             pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'
-                            weiight = 10
+                            weight = 10
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Капельница от алкоголя на дому'
                             pageRef = '/services/kapelnica_ot_alkogola_na_domy_umbrellaplus'
-                            weiight = 20
+                            weight = 20
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Капельница от наркотиков на дому'
                             pageRef = '/services-nark/kapelnica-ot-narkotikov-na-domu'
-                            weiight = 30
+                            weight = 30
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Вызов нарколога на дом'
                             pageRef = '/services/narkolog'
-                            weiight = 40
+                            weight = 40
                             parent = 'services-doctor'
 # МЕДСЕСТРА НА ДОМ
                     [[languages.ru.menus.main]]
@@ -101,22 +101,22 @@ defaultContentLanguageInSubdir = false
                         [[languages.ru.menus.main]]
                             name = 'Капельница на дому'
                             pageRef = '/services-sister'
-                            weiight = 10
+                            weight = 10
                             parent = 'services-sister'
                         [[languages.ru.menus.main]]
                             name = 'Укол на дому'
                             pageRef = '/'
-                            weiight = 20
+                            weight = 20
                             parent = 'services-sister'
                         [[languages.ru.menus.main]]
                             name = 'Перевязка на дому'
                             pageRef = '/'
-                            weiight = 30
+                            weight = 30
                             parent = 'services-sister'
                         [[languages.ru.menus.main]]
                             name = 'Набор анализов на дому'
                             pageRef = '/'
-                            weiight = 40
+                            weight = 40
                             parent = 'services-sister'
 # ЛЕЧЕНИЕ АЛКОГОЛИЗМА
                     [[languages.ru.menus.main]]
@@ -127,27 +127,27 @@ defaultContentLanguageInSubdir = false
                         [[languages.ru.menus.main]]
                             name = 'Помощь при мужском алкоголизме'
                             pageRef = '/services/lechenie-alkogolizma'
-                            weiight = 10
+                            weight = 10
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
                             name = 'Помощь при женском алкоголизме'
                             pageRef = '/services/lechenie-jenskogo-alkogolizma-umbrellaplus'
-                            weiight = 20
+                            weight = 20
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
                             name = 'Лечение военного алкоголизма'
                             pageRef = '/services/lechenie-alk-y-voenih'
-                            weiight = 30
+                            weight = 30
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
                             name = 'Лечение алкоголизма амбулаторно'
                             pageRef = '/services/lechenie-alkogolizma'
-                            weiight = 40
+                            weight = 40
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
                             name = 'Лечение алкоголизма стационар'
                             pageRef = '/services/lechenie-alkogolizma'
-                            weiight = 50
+                            weight = 50
                             parent = 'services-alk'
 # ЛЕЧЕНИЕ НАРКОМАНИИ
                     [[languages.ru.menus.main]]
@@ -158,62 +158,62 @@ defaultContentLanguageInSubdir = false
                         [[languages.ru.menus.main]]
                             name = 'Лечение от опиоидов'
                             pageRef = '/services-nark/lechenie-narkomanii'
-                            weiight = 10
+                            weight = 10
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от прегабалинов'
                             pageRef = '/services-nark/lechenie-narkomanii'
-                            weiight = 20
+                            weight = 20
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от кокаина'
                             pageRef = '/services-nark/detox-ot-kokaina'
-                            weiight = 30
+                            weight = 30
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от амфетамина'
                             pageRef = '/services-nark/detox-ot-amfetamina'
-                            weiight = 40
+                            weight = 40
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от мефедрона'
                             pageRef = '/services-nark/detox-ot-metadona'
-                            weiight = 50
+                            weight = 50
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от солей'
                             pageRef = '/services-nark/detox-ot-soli'
-                            weiight = 60
+                            weight = 60
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от ЛСД'
                             pageRef = '/services-nark/detox-ot-lsd'
-                            weiight = 70
+                            weight = 70
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от Альфа-PVP'
                             pageRef = '/services-nark/lechenie-narkomanii'
-                            weiight = 80
+                            weight = 80
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от Метадона'
                             pageRef = '/services-nark/detox-ot-metadona'
-                            weiight = 90
+                            weight = 90
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от MDMA'
                             pageRef = '/services-nark/detox-ot-mdma'
-                            weiight = 100
+                            weight = 100
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от Налбуфина'
                             pageRef = '/services-nark/detox-ot-nalbufina'
-                            weiight = 110
+                            weight = 110
                             parent = 'services-nark'
                         [[languages.ru.menus.main]]
                             name = 'Лечение от Барбитуратов'
                             pageRef = '/services-nark/lechenie-narkomanii'
-                            weiight = 120
+                            weight = 120
                             parent = 'services-nark'
 # КОДИРОВАНИЕ ОТ АЛКОГОЛИЗМА
                     [[languages.ru.menus.main]]
@@ -224,37 +224,37 @@ defaultContentLanguageInSubdir = false
                         [[languages.ru.menus.main]]
                             name = 'Укол Дисульфирам (3, 6, 8 месяцев)'
                             pageRef = '/services/kodirovka-ot-alkogolia-disulfiram-umbrellaplus'
-                            weiight = 10
+                            weight = 10
                             parent = 'kod'
                         [[languages.ru.menus.main]]
                             name = 'Укол Эспераль (6, 12 месяцев)'
                             pageRef = '/services/kodirovka-ot-alkogolizma-espiarl-umbrellaplus'
-                            weiight = 20
+                            weight = 20
                             parent = 'kod'
                         [[languages.ru.menus.main]]
                             name = 'Укол Вивитрол (3 месяца)'
                             pageRef = '/services/kodirovka-ot-alkogolia-umbrellaplus'
-                            weiight = 30
+                            weight = 30
                             parent = 'kod'
                         [[languages.ru.menus.main]]
                             name = 'Подшивка Дисульфирам (12, 24, 36 месяцев)'
                             pageRef = '/services/kodirovka-ot-alkogolia-umbrellaplus'
-                            weiight = 40
+                            weight = 40
                             parent = 'kod'
                         [[languages.ru.menus.main]]
                             name = 'Подшивка Эспераль (12, 24, 36 месяцев)'
                             pageRef = '/services/kodirovka-ot-alkogolia-umbrellaplus'
-                            weiight = 50
+                            weight = 50
                             parent = 'kod'
                         [[languages.ru.menus.main]]
                             name = 'Кодирование Довженко'
                             pageRef = '/services/kodirovanie-po-dovgenko'
-                            weiight = 60
+                            weight = 60
                             parent = 'kod'
                         [[languages.ru.menus.main]]
                             name = 'Раскодировка от алкоголизма'
                             pageRef = '/'
-                            weiight = 70
+                            weight = 70
                             parent = 'kod'
 # ЛЕЧЕНИЕ ПИЩЕВОГО ОТРАВЛЕНИЯ
                     [[languages.ru.menus.main]]
@@ -482,25 +482,30 @@ defaultContentLanguageInSubdir = false
                         weight = 10
                         parent = 'services'
                         identifier = 'services-doctor'
-                        [[languages.ru.menus.main]]
+                        [[languages.uk.menus.main]]
                             name = 'Екстрене витверезіння'
-                            pageRef = '/services/ekstrene-vytverezinnia.md'
-                            weiight = 5
+                            pageRef = '/services/ekstrene-vytverezinnia'
+                            weight = 5
                             parent = 'services-doctor'
                         [[languages.uk.menus.main]]
                             name = 'Виведення із запою вдома'
                             pageRef = '/services/Vivod-iz-zapoia-na-domy-UmbrellaPlus-ua'
-                            weiight = 10
+                            weight = 10
                             parent = 'services-doctor'
                         [[languages.uk.menus.main]]
                             name = 'Крапельниця від алкоголю вдома'
                             pageRef = '/services/Kapelnica_ot_alkogola_na_domy_umbrellaplus-ua'
-                            weiight = 20
+                            weight = 20
                             parent = 'services-doctor'
                         [[languages.uk.menus.main]]
                             name = 'Крапельниця від наркотиків вдома'
                             pageRef = '/services/narkolog-ua'
-                            weiight = 30
+                            weight = 30
+                            parent = 'services-doctor'
+                        [[languages.uk.menus.main]]
+                            name = 'Виклик нарколога на дім'
+                            pageRef = '/services/narkolog'
+                            weight = 40
                             parent = 'services-doctor'
 # МЕДСЕСТРА НА ДІМ               
                 [[languages.uk.menus.main]] 
@@ -512,22 +517,22 @@ defaultContentLanguageInSubdir = false
                     [[languages.uk.menus.main]]
                             name = 'Крапельниця на дому'
                             pageRef = '/services-sister'
-                            weiight = 10
+                            weight = 10
                             parent = 'services-sister'
                             [[languages.uk.menus.main]]
                             name = 'Вколи на дому'
                             pageRef = '/services-sister'
-                            weiight = 20
+                            weight = 20
                             parent = 'services-sister'
                             [[languages.uk.menus.main]]
                             name = 'Перев язка на дому'
                             pageRef = '/services-sister'
-                            weiight = 30
+                            weight = 30
                             parent = 'services-sister'
                             [[languages.uk.menus.main]]
                             name = 'Набор аналізів на дому'
                             pageRef = '/services-sister'
-                            weiight = 40
+                            weight = 40
                             parent = 'services-sister'
                 [[languages.uk.menus.main]]
                     name = 'Лікування алкоголізму'
@@ -537,27 +542,27 @@ defaultContentLanguageInSubdir = false
                     [[languages.uk.menus.main]]
                         name = 'Допомога при чоловічому алкоголізмі'
                         pageRef = '/services/lechenie-alkogolizma-ua'
-                        weiight = 10
+                        weight = 10
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
                         name = 'Допомога при жіночому алкоголізмі'
                         pageRef = '/services/lechenie-jenskogo-alkogolizma-umbrellaplus-ua'
-                        weiight = 20
+                        weight = 20
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
                         name = 'Лікування військового алкоголізму'
                         pageRef = '/services/lechenie-alkogolizma-voenim-ua'
-                        weiight = 30
+                        weight = 30
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
                         name = 'Амбулаторне лікування алкоголізму'
                         pageRef = '/services/lechenie-alkogolizma-ua'
-                        weiight = 40
+                        weight = 40
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
                         name = 'Стаціонарне лікування алкоголізму'
                         pageRef = '/services/lechenie-alkogolizma-ua'
-                        weiight = 50
+                        weight = 50
                         parent = 'services-alk'
 
                 # ЛІКУВАННЯ НАРКОЗАЛЕЖНОСТІ
@@ -569,62 +574,62 @@ defaultContentLanguageInSubdir = false
                     [[languages.uk.menus.main]]
                         name = 'Лікування опіоїдної залежності'
                         pageRef = '/services-nark/lechenie-narkomanii-ua'
-                        weiight = 10
+                        weight = 10
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від прегабаліну'
                         pageRef = '/services-nark/lechenie-narkomanii-ua'
-                        weiight = 20
+                        weight = 20
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від кокаїну'
                         pageRef = '/services-nark/detox-ot-kokaina-ua'
-                        weiight = 30
+                        weight = 30
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від амфетаміну'
                         pageRef = '/services-nark/detox-ot-amfetamina-ua'
-                        weiight = 40
+                        weight = 40
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від мефедрону'
                         pageRef = '/services-nark/detox-ot-metadona-ua'
-                        weiight = 50
+                        weight = 50
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від солей'
                         pageRef = '/services-nark/detox-ot-soli-ua'
-                        weiight = 60
+                        weight = 60
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від ЛСД'
                         pageRef = '/services-nark/detox-ot-lsd-ua'
-                        weiight = 70
+                        weight = 70
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від Альфа-PVP'
                         pageRef = '/services-nark/lechenie-narkomanii-ua'
-                        weiight = 80
+                        weight = 80
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від метадону'
                         pageRef = '/services-nark/detox-ot-metadona-ua'
-                        weiight = 90
+                        weight = 90
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від MDMA'
                         pageRef = '/services-nark/detox-ot-mdma-ua'
-                        weiight = 100
+                        weight = 100
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від налбуфіну'
                         pageRef = '/services-nark/detox-ot-nalbufina-ua'
-                        weiight = 110
+                        weight = 110
                         parent = 'services-nark'
                     [[languages.uk.menus.main]]
                         name = 'Лікування залежності від барбітуратів'
                         pageRef = '/services-nark/lechenie-narkomanii-ua'
-                        weiight = 120
+                        weight = 120
                         parent = 'services-nark'
 
                 # КОДУВАННЯ ВІД АЛКОГОЛІЗМУ
@@ -636,37 +641,37 @@ defaultContentLanguageInSubdir = false
                     [[languages.uk.menus.main]]
                         name = 'Ін’єкція Дисульфіраму (3, 6, 8 місяців)'
                         pageRef = '/services/kodirovka-ot-alkogolia-disulfiram-umbrellaplus-ua'
-                        weiight = 10
+                        weight = 10
                         parent = 'kod'
                     [[languages.uk.menus.main]]
                         name = 'Ін’єкція Еспералю (6, 12 місяців)'
                         pageRef = '/services/kodirovka-ot-alkogolizma-espiarl-umbrellaplus-ua'
-                        weiight = 20
+                        weight = 20
                         parent = 'kod'
                     [[languages.uk.menus.main]]
                         name = 'Ін’єкція Вівітролу (3 місяці)'
                         pageRef = '/services/kodirovka-ot-alkogolia-umbrellaplus-ua'
-                        weiight = 30
+                        weight = 30
                         parent = 'kod'
                     [[languages.uk.menus.main]]
                         name = 'Підшивка Дисульфіраму (12, 24, 36 місяців)'
                         pageRef = '/services/kodirovka-ot-alkogolia-umbrellaplus-ua'
-                        weiight = 40
+                        weight = 40
                         parent = 'kod'
                     [[languages.uk.menus.main]]
                         name = 'Підшивка Еспералю (12, 24, 36 місяців)'
                         pageRef = '/services/kodirovka-ot-alkogolizma-espiarl-umbrellaplus-ua'
-                        weiight = 50
+                        weight = 50
                         parent = 'kod'
                     [[languages.uk.menus.main]]
                         name = 'Кодування за методом Довженка'
                         pageRef = '/services/kodirovanie-po-dovgenko-ua'
-                        weiight = 60
+                        weight = 60
                         parent = 'kod'
                     [[languages.uk.menus.main]]
                         name = 'Розкодування від алкоголізму'
                         pageRef = '/services/kodirovanie-po-dovgenko-ua'
-                        weiight = 70
+                        weight = 70
                         parent = 'kod'
 
                 # ЛІКУВАННЯ ХАРЧОВОГО ОТРУЄННЯ
