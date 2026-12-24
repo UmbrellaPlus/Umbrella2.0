@@ -89,7 +89,7 @@ defaultContentLanguageInSubdir = false
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Вызов нарколога на дом'
-                            pageRef = '/services/narkolog'
+                            pageRef = '/services-doctor'
                             weight = 40
                             parent = 'services-doctor'
 # МЕДСЕСТРА НА ДОМ
@@ -498,12 +498,12 @@ defaultContentLanguageInSubdir = false
                             parent = 'services-doctor'
                         [[languages.uk.menus.main]]
                             name = 'Крапельниця від наркотиків вдома'
-                            pageRef = '/services/narkolog-ua'
+                            pageRef = '/services-nark/krapelnytsia-vid-narkotykiv-na-domu'
                             weight = 30
                             parent = 'services-doctor'
                         [[languages.uk.menus.main]]
                             name = 'Виклик нарколога на дім'
-                            pageRef = '/services/narkolog'
+                            pageRef = '/services-doctor'
                             weight = 40
                             parent = 'services-doctor'
 # МЕДСЕСТРА НА ДІМ               
