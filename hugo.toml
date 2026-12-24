@@ -51,8 +51,8 @@ defaultContentLanguageInSubdir = false
 # МЕНЮ - РУССКАЯ ВЕРСИЯ САЙТА
     [languages.ru]
         contentDir = 'content/ru-lang'
-        languageCode = 'ru-UA'
-        languageName = 'RU'
+        locate = 'ru-UA'
+        label = 'RU'
         weight = 10
 # УСЛУГИ
             [[languages.ru.menus.main]]
@@ -466,8 +466,8 @@ defaultContentLanguageInSubdir = false
 # МЕНЮ - УКРАЇНСЬКА ВЕРСІЯ САЙТУ
     [languages.uk]
         contentDir = 'content/ua-lang'
-        languageCode = 'uk-UA'
-        languageName = 'UA'
+        locate = 'uk-UA'
+        label = 'UA'
         weight = 20
 # ПОСЛГУИ
             [[languages.uk.menus.main]]

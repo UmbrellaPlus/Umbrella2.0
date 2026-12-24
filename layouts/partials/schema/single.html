@@ -10,8 +10,8 @@
           "@id": "{{ .Permalink }}"
         },
         "headline":"{{ .Params.tabTitle }}",
-        "datePublished":"{{ with .Params.date }}{{ time.Format "2006-01-02T15:04:05Z07:00" . }}{{ end }}",
-        "dateModified":"{{ with .Params.lastmod }}{{ time.Format "2006-01-02T15:04:05Z07:00" . }}{{ end }}",
+        "datePublished":"{{ with .Date }}{{ time.Format "2006-01-02T15:04:05Z07:00" . }}{{ end }}",
+        "dateModified":"{{ with .Lastmod }}{{ time.Format "2006-01-02T15:04:05Z07:00" . }}{{ end }}",
         "image":"{{ .Params.image | absURL}}",
         "author":{
           {{if eq .Params.expert "kostya"}}

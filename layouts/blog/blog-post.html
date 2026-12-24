@@ -19,7 +19,7 @@
     <main>
       <div class="hero-text">
         <h1>{{.Title}}</h1>
-        <p>{{.Params.Description}}</p>
+        <p>{{.Description}}</p>
       </div>
       <div class="main-image">
         {{ with .Params.image }} {{ with resources.Get . }} {{ with .Resize

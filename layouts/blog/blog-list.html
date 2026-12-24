@@ -40,10 +40,10 @@
               {{end}} {{end}} {{end}}
             </div>
             <p style="color: grey; font-size: 12px">
-              Дата написания: {{.Params.date | time.Format ":date_medium"}}
+              Дата написания: {{.Date | time.Format ":date_medium"}}
             </p>
             <h3>{{ .Title }}</h3>
-            <p>{{.Params.description}}</p>
+            <p>{{.Description}}</p>
           </div>
           <div class="blog-list-post-lower-part">
             {{ printf "Время чтения ~%d мин." .ReadingTime }}
@@ -61,10 +61,10 @@
               {{end}} {{end}} {{end}}
             </div>
             <p style="color: grey; font-size: 12px">
-              Дата написання: {{.Params.date | time.Format ":date_medium"}}
+              Дата написання: {{.Date | time.Format ":date_medium"}}
             </p>
             <h3>{{ .Title }}</h3>
-            <p>{{.Params.description}}</p>
+            <p>{{.Description}}</p>
           </div>
           <div class="blog-list-post-lower-part">
             {{ printf "Час прочитання ~%d хв." .ReadingTime }}
