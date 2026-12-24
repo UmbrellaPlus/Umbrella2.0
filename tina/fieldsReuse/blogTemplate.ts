@@ -112,6 +112,15 @@ export const blogTemplate: TinaField[] = [
     },
   },
   {
+    type: "string",
+    label: "TranslationKey",
+    name: "translationKey",
+    ui: {
+      description:
+        "Нужно чтобы статья на русском языке и украинском правильно переключалась при переводе. Подробнее в Мануале по сайту. Должно совпадать в русской и украинской версиях статьи. Например, lechenie-alkogolisma",
+    },
+  },
+  {
     type: "rich-text",
     label: "Основной текст страницы",
     name: "body",

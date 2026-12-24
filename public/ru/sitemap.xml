@@ -4005,6 +4005,16 @@
     <loc>https://umbrella-plus.com.ua/services/kapli-midzo/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/services/ekstrennoe-vytrezvlenie/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://umbrella-plus.com.ua/services/ekstrennoe-vytrezvlenie/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk"
+                href="https://umbrella-plus.com.ua/uk/services/ekstrene-vytverezinnia/"
+                />
   </url><url>
     <loc>https://umbrella-plus.com.ua/services/vivod-iz-zapoia-umbrellaplus/</loc>
   </url>

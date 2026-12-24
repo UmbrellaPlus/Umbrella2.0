@@ -12,7 +12,7 @@
 - [Добавление скриношотов в блок "Отзывы пациентов"](https://github.com/UmbrellaPlus/Umbrella2.0#%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%BA%D1%80%D0%B8%D0%BD%D0%BE%D1%88%D0%BE%D1%82%D0%BE%D0%B2-%D0%B2-%D0%B1%D0%BB%D0%BE%D0%BA-%D0%BE%D1%82%D0%B7%D1%8B%D0%B2%D1%8B-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
 - [Добавление новых вопросов в раздел FAQ](https://github.com/UmbrellaPlus/Umbrella2.0#%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%BE%D0%B2%D1%8B%D1%85-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2-%D0%B2-%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB-faq)
 - [Изменение ссылок в меню](https://github.com/UmbrellaPlus/Umbrella2.0#%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BE%D0%BA-%D0%B2-%D0%BC%D0%B5%D0%BD%D1%8E)
-
+- [translationKey]()
 
 ## Добавление статьи
 
@@ -184,3 +184,15 @@
 3. Скачиваешь в разрешении 64х64
 4. Добавляешь её в папку ICONS в Медиа
 5. Выбираешь картинку при редактировании страницы
+
+## translationKey
+
+Нужно чтобы при переключении языка русская версия статьи совпадала с украинской. Если название файла одинаковое, например:
+https://umbrella-plus.com.ua/services-sister/
+https://umbrella-plus.com.ua/uk/services-sister/
+То в этом случае можно ничего не указывать, сайт автоматически поймет, что это одна и та же статья.
+Но если название файлов разные:
+https://umbrella-plus.com.ua/services/ekstrennoe-vytrezvlenie/
+https://umbrella-plus.com.ua/uk/services/ekstrene-vytverezinnia/
+То нужно указывать translationKey. К примеру, ekstrennoe-vytrezvlenie. Оно должно быть одинаковым как в русской версии сайта так и в украинской.
+Тогда при переключении языка, сайт будет перекидывать на одну и ту же статью.

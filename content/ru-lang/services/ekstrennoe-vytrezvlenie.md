@@ -11,6 +11,7 @@ expert: kostya
 faq: vivod
 interestingArticleName: Выход из запоя уменьшением дозы алкоголя («лесенкой»)
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/vyhod-iz-zapoya-umensheniem-dozy-alkogolya/'
+translationKey: ekstrennoe-vytrezvlenie
 ---
 
 ## Экстренное вытрезвление — круглосуточная помощь нарколога

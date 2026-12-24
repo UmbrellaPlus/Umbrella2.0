@@ -3584,6 +3584,16 @@
     <loc>https://umbrella-plus.com.ua/uk/services/vivod-iz-zapoia-umbrellaplus-ua/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/services/ekstrene-vytverezinnia/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://umbrella-plus.com.ua/services/ekstrennoe-vytrezvlenie/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk"
+                href="https://umbrella-plus.com.ua/uk/services/ekstrene-vytverezinnia/"
+                />
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/contacts/</loc>
     <xhtml:link

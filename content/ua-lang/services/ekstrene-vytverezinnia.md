@@ -11,6 +11,7 @@ expert: kostya
 faq: vivod
 interestingArticleName: Вихід із запою зменшенням дози алкоголю («сходинками»)
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/vyhid-iz-zapoyu-zmenshennyam-dozy-alkogolyu/'
+translationKey: ekstrennoe-vytrezvlenie
 ---
 
 ## Екстрене витверезіння — цілодобова допомога нарколога

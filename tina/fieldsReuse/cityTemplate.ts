@@ -218,15 +218,26 @@ export const cityTemplate: TinaField[] = [
   {
     type: "string",
     label: "Цена (используется только на страницах услуг)",
-    name: "price",    ui: {
+    name: "price",
+    ui: {
       description: "Например: От 2499 грн",
     },
   },
   {
     type: "string",
     label: "Длительность (используется только на страницах услуг)",
-    name: "duration",    ui: {
+    name: "duration",
+    ui: {
       description: "Например: 30-60 мин",
+    },
+  },
+  {
+    type: "string",
+    label: "TranslationKey",
+    name: "translationKey",
+    ui: {
+      description:
+        "Нужно чтобы статья на русском языке и украинском правильно переключалась при переводе. Подробнее в Мануале по сайту. Должно совпадать в русской и украинской версиях статьи. Например, lechenie-alkogolisma",
     },
   },
   {
