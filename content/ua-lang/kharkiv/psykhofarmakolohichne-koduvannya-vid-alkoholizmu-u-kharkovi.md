@@ -1,6 +1,6 @@
 ---
 date: 2026-11-21T15:39:22.571Z
-lastmod: 2026-12-23T20:39:36.846Z
+lastmod: 2026-12-29T18:53:14.758Z
 tabTitle: Психофармакологічне кодування від алкоголізму у Харкові — сучасний підхід до лікування залежності Umbrella Plus | Від 20000 грн
 title: Психофармакологічне кодування від алкоголізму у Харкові
 description: Сучасний підхід до лікування залежності
@@ -13,6 +13,7 @@ expert: olga
 faq: kodirovka
 interestingArticleName: Лікування алкоголізму за методом Шичка
 interestingArticleLink: 'https://umbrella-plus.com.ua/uk/blog/likuvannia-alkoholizmu-za-metodom-shychka/'
+translationKey: psikhofarmakologicheskoe-kodirovanie-ot-alkogolizma-v-kharkove
 ---
 
 ## Психофармакологічне кодування від алкоголізму в Харкові
