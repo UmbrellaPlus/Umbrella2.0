@@ -1,8 +1,9 @@
 ---
 show: true
-tabTitle: Лечение женского алкоголизма | Umbrella Plus | От 2199 грн
+date: 2025-03-11T13:23:46.801Z
+tabTitle: 'Лечение женского алкоголизма — анонимная помощь нарколога, методы лечения и цены | Umbrella Plus | От 2199 грн'
 title: Лечение женского алкоголизма
-description: Комплексный подход для восстановления здоровья и жизни
+description: 'Анонимная помощь нарколога, методы лечения и цены'
 image: /img/services/lechenie-jenskogo-alkogolizma.jpg
 imageText: Лечение женского алкоголизма UmbrellaPlus
 ratingAvarage: 4.99/5
