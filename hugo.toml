@@ -61,7 +61,8 @@ defaultContentLanguageInSubdir = false
                 url = '/services'
                 weight = 10
                 identifier = 'services'
-# НАРКОЛОГ НА ДОМ
+                pre = '<i data-lucide="briefcase-medical"></i>'
+    # НАРКОЛОГ НА ДОМ
                     [[languages.ru.menus.main]]
                         name = 'Нарколог на дом'
                         weight = 10
@@ -92,7 +93,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services-doctor'
                             weight = 40
                             parent = 'services-doctor'
-# МЕДСЕСТРА НА ДОМ
+    # МЕДСЕСТРА НА ДОМ
                     [[languages.ru.menus.main]]
                         name = 'Медсеcтра на дом'
                         weight = 20
@@ -118,7 +119,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/'
                             weight = 40
                             parent = 'services-sister'
-# ЛЕЧЕНИЕ АЛКОГОЛИЗМА
+    # ЛЕЧЕНИЕ АЛКОГОЛИЗМА
                     [[languages.ru.menus.main]]
                         name = 'Лечение алкоголизма'
                         weight = 30
@@ -149,7 +150,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services/lechenie-alkogolizma'
                             weight = 50
                             parent = 'services-alk'
-# ЛЕЧЕНИЕ НАРКОМАНИИ
+    # ЛЕЧЕНИЕ НАРКОМАНИИ
                     [[languages.ru.menus.main]]
                         name = 'Лечение наркомании'
                         weight = 40
@@ -215,7 +216,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services-nark/lechenie-narkomanii'
                             weight = 120
                             parent = 'services-nark'
-# КОДИРОВАНИЕ ОТ АЛКОГОЛИЗМА
+    # КОДИРОВАНИЕ ОТ АЛКОГОЛИЗМА
                     [[languages.ru.menus.main]]
                         name = 'Кодирование от алкоголизма и наркомании'
                         weight = 50
@@ -256,7 +257,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/'
                             weight = 70
                             parent = 'kod'
-# ЛЕЧЕНИЕ ПИЩЕВОГО ОТРАВЛЕНИЯ
+    # ЛЕЧЕНИЕ ПИЩЕВОГО ОТРАВЛЕНИЯ
                     [[languages.ru.menus.main]]
                         name = 'Лечение пищевого отравления'
                         weight = 55
@@ -272,7 +273,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services-otravlenie'
                             weight = 20
                             parent = 'otravlenie'
-# ВИТАМИННЫЕ И ВОССТАНОВИТЕЛЬНЫЕ КАПЕЛЬНИЦЫ
+    # ВИТАМИННЫЕ И ВОССТАНОВИТЕЛЬНЫЕ КАПЕЛЬНИЦЫ
                     [[languages.ru.menus.main]]
                         name = 'Витаминные и восстановительные капельницы'
                         weight = 60
@@ -313,7 +314,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services-vitamini'
                             weight = 70
                             parent = 'vitamini'
-# АМБУЛАТОРНЫЕ КАПЕЛЬНИЦЫ
+    # АМБУЛАТОРНЫЕ КАПЕЛЬНИЦЫ
                     [[languages.ru.menus.main]]
                         name = 'Амбулаторные капельницы'
                         weight = 65
@@ -339,7 +340,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services/konsultacia-narkologa'
                             weight = 40
                             parent = 'ambulatory'
-# ВОССТАНОВЛЕНИЕ ПОСЛЕ ХИМИОТЕРАПИИ
+    # ВОССТАНОВЛЕНИЕ ПОСЛЕ ХИМИОТЕРАПИИ
                     [[languages.ru.menus.main]]
                         name = 'Восстановление после химиотерапии'
                         weight = 70
@@ -350,7 +351,7 @@ defaultContentLanguageInSubdir = false
                             pageRef = '/services-khymioterapiya'
                             weight = 10
                             parent = 'khymioterapiya'
-# РЕАБИЛИТАЦИЯ
+    # РЕАБИЛИТАЦИЯ
                     [[languages.ru.menus.main]]
                         name = 'Реабилитация'
                         weight = 80
@@ -371,15 +372,18 @@ defaultContentLanguageInSubdir = false
                 url = '/doctors'
                 weight = 20
                 identifier = 'doctors'
+                pre = '<i data-lucide="user-round-stethoscope"></i>'
             [[languages.ru.menus.main]]
                 name = 'Блог'
                 pageRef = '/blog'
                 weight = 30
+                pre = '<i data-lucide="clipboard-plus"></i>'
             [[languages.ru.menus.main]]
                 name = 'Филиалы'
                 weight = 40
                 pageRef = '#'
                 identifier = 'filials'
+                pre = '<i data-lucide="hospital"></i>'
                     [[languages.ru.menus.main]]
                         name = 'Киев'
                         pageRef = '/kiev'
@@ -434,10 +438,12 @@ defaultContentLanguageInSubdir = false
                 name = 'Отзывы'
                 url = '/reviews'
                 weight = 50
+                pre = '<i data-lucide="messages-square"></i>'
             [[languages.ru.menus.main]]
                 name = 'Дополнительно'
                 weight = 60
                 identifier = 'extra'
+                pre = '<i data-lucide="plus"></i>'
                     [[languages.ru.menus.main]]
                         name = 'О нас'
                         pageRef = '/about-us'

@@ -117,7 +117,14 @@ nav > a img {
     height: 15px;
 }
 
-
+/* icon */
+.header-icon{
+    vertical-align: middle;
+}
+svg.lucide {
+  stroke: var(--blue);
+  stroke-width: 2;
+}
 /* ========================================
    MOBILE NAVIGATION
 ======================================== */

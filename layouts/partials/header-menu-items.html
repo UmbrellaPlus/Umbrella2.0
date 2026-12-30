@@ -1,7 +1,8 @@
 
 <li>
   <a href="{{ .URL }}">
-    {{ .Name }}
+    <div><span class="header-icon">{{.Pre}}</span> {{ .Name }}</div>
+    
 
     {{ if .HasChildren }}
       <img
