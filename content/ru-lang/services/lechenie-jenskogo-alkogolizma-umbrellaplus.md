@@ -7,8 +7,13 @@ description: 'Анонимная помощь нарколога, методы �
 image: /img/services/lechenie-jenskogo-alkogolizma.jpg
 imageText: Лечение женского алкоголизма UmbrellaPlus
 ratingAvarage: 4.99/5
-rating: '12734'
+rating: '5734'
 reviewType: alk-2
+expert: stas
+faq: alkogolism
+interestingArticleName: 'Стадии женского алкоголизма: первые признаки, симптомы и лечение'
+interestingArticleLink: 'https://umbrella-plus.com.ua/blog/stadii-zhenskogo-alkogolizma/'
+translationKey: lechenie-jenskogo-alkogolizma-umbrellaplus
 ---
 
 ## Лечение женского алкоголизма — анонимная помощь нарколога, методы лечения и цены
