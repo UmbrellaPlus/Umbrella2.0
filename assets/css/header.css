@@ -180,7 +180,7 @@ nav > a img {
     background-color: #f2f2f2;
     border-radius: 3px;
 
-    border-bottom-color: var(--header-border);
+    border-bottom-color: transparent;
 }
 
 /* All mobile submenus */
@@ -212,6 +212,14 @@ nav > a img {
 
 #nav-links li:hover > ul {
     /* No hover behavior on mobile */
+}
+
+@media (max-width: 768px) {
+    #nav-links a:focus,
+    #nav-links a:active,
+    #nav-links li.active > a {
+        border-bottom-color: var(--header-border);
+    }
 }
 
 
