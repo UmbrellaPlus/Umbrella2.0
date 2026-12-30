@@ -5,7 +5,7 @@ tabTitle: 'Лечение женского алкоголизма — анони
 title: Лечение женского алкоголизма
 description: 'Анонимная помощь нарколога, методы лечения и цены'
 image: /img/services/lechenie-jenskogo-alkogolizma.jpg
-imageText: Лечение женского алкоголизма UmbrellaPlus
+imageText: 'Лечение женского алкоголизма — анонимная помощь нарколога, методы лечения и цены'
 ratingAvarage: 4.99/5
 rating: '5734'
 reviewType: alk-2
