@@ -134,7 +134,7 @@ defaultContentLanguageInSubdir = false
                             weight = 20
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
-                            name = 'Лечение военного алкоголизма'
+                            name = 'Лечение алкоголизма у военных'
                             pageRef = '/services/lechenie-alk-y-voenih'
                             weight = 30
                             parent = 'services-alk'
@@ -379,7 +379,6 @@ defaultContentLanguageInSubdir = false
             [[languages.ru.menus.main]]
                 name = 'Филиалы'
                 weight = 40
-                pageRef = '#'
                 identifier = 'filials'
                 pre = '<i data-lucide="hospital"></i>'
                     [[languages.ru.menus.main]]
@@ -477,9 +476,9 @@ defaultContentLanguageInSubdir = false
 # ПОСЛГУИ
             [[languages.uk.menus.main]]
                 name = 'Послуги'
-                pageRef = '/services'
                 weight = 10
-            identifier = 'services'
+                identifier = 'services'
+                pre = '<i data-lucide="briefcase-medical"></i>'
 # НАРКОЛОГ НА ДІМ
                     [[languages.uk.menus.main]]
                         name = 'Нарколог на дім'
@@ -554,7 +553,7 @@ defaultContentLanguageInSubdir = false
                         weight = 20
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
-                        name = 'Лікування військового алкоголізму'
+                        name = 'Лікування алкоголізму у військових'
                         pageRef = '/services/lechenie-alkogolizma-voenim-ua'
                         weight = 30
                         parent = 'services-alk'
@@ -798,14 +797,17 @@ defaultContentLanguageInSubdir = false
                 url = '/uk/doctors'
                 weight = 20
                 identifier = 'doctors'
+                pre = '<i data-lucide="user-round-stethoscope"></i>'
             [[languages.uk.menus.main]]
                 name = 'Блог'
                 pageRef = '/blog'
                 weight = 30
+                pre = '<i data-lucide="clipboard-plus"></i>'
             [[languages.uk.menus.main]]
             name = 'Філіали'
             weight = 30
             identifier = 'filials'
+            pre = '<i data-lucide="hospital"></i>'
                     [[languages.uk.menus.main]]
                         name = 'Київ'
                         pageRef = '/kiev'
@@ -860,6 +862,7 @@ defaultContentLanguageInSubdir = false
                 name = 'Додатково'
                 weight = 60
                 identifier = 'extra'
+                pre = '<i data-lucide="plus"></i>'
                         [[languages.uk.menus.main]]
                         name = 'Відгуки'
                         url = '/uk/reviews'

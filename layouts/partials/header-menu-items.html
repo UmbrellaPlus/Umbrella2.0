@@ -1,6 +1,8 @@
 
 <li>
-  <a href="{{ .URL }}">
+  <a href="{{ .URL }}"
+  {{ if or (eq .Identifier "services") (eq .Identifier "filials") (eq .Identifier "extra") }}onclick="event.preventDefault(); return false;"{{ end }}
+  >
     <div><span class="header-icon">{{.Pre}}</span> {{ .Name }}</div>
     
 
