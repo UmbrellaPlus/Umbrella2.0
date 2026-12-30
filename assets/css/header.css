@@ -282,6 +282,8 @@ svg.lucide {
         overflow: visible;
 
         background: transparent;
+
+        font-size: 12px;
     }
 
     #nav-links > li {

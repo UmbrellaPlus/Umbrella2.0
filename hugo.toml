@@ -57,8 +57,6 @@ defaultContentLanguageInSubdir = false
 # УСЛУГИ
             [[languages.ru.menus.main]]
                 name = 'Услуги'
-                pageRef = '/services'
-                url = '/services'
                 weight = 10
                 identifier = 'services'
                 pre = '<i data-lucide="briefcase-medical"></i>'
@@ -435,15 +433,16 @@ defaultContentLanguageInSubdir = false
                         weight = 100
                         parent = 'filials'
             [[languages.ru.menus.main]]
-                name = 'Отзывы'
-                url = '/reviews'
-                weight = 50
-                pre = '<i data-lucide="messages-square"></i>'
-            [[languages.ru.menus.main]]
                 name = 'Дополнительно'
                 weight = 60
                 identifier = 'extra'
                 pre = '<i data-lucide="plus"></i>'
+                    [[languages.ru.menus.main]]
+                        name = 'Отзывы'
+                        url = '/reviews'
+                        weight = 10
+                        parent = 'extra'
+                        pre = '<i data-lucide="messages-square"></i>'
                     [[languages.ru.menus.main]]
                         name = 'О нас'
                         pageRef = '/about-us'
@@ -858,13 +857,14 @@ defaultContentLanguageInSubdir = false
                         weight = 100 
                         parent = 'filials'
             [[languages.uk.menus.main]]
-                name = 'Відгуки'
-                url = '/uk/reviews'
-                weight = 50
-            [[languages.uk.menus.main]]
                 name = 'Додатково'
                 weight = 60
                 identifier = 'extra'
+                        [[languages.uk.menus.main]]
+                        name = 'Відгуки'
+                        url = '/uk/reviews'
+                        weight = 10
+                        parent = 'extra'
                     [[languages.uk.menus.main]]
                         name = 'Про нас'
                         pageRef = '/about-us'
