@@ -1,13 +1,19 @@
 ---
 show: true
-tabTitle: Лечение алкоголизма | Umbrella Plus | От 2199 грн
-title: Лечение алкоголизма
-description: Трезвость начинается здесь
+date: 2025-03-10T19:15:46.682Z
+lastmod: 2026-12-29T19:16:59.824Z
+tabTitle: Амбулаторное лечение алкогольной зависимости — анонимная помощь нарколога | Umbrella Plus | От 2199 грн
+title: Амбулаторное лечение алкогольной зависимости
+description: Анонимная помощь нарколога
 image: /img/services/lechenie-alkogolizma (2).jpg
-imageText: Лечение алкоголизма
+imageText: Амбулаторное лечение алкогольной зависимости — анонимная помощь нарколога
 ratingAvarage: 4.98/5
-rating: '19283'
+rating: '9283'
 reviewType: alk-1
+expert: olga
+faq: alkogolism
+interestingArticleName: Что хорошо помогает после запоя?
+interestingArticleLink: 'https://umbrella-plus.com.ua/blog/chto-horosho-pomogaet-posle-zapoya/'
 translationKey: lechenie-alkogolizma
 ---
 
