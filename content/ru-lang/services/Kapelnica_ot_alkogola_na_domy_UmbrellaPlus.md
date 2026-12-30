@@ -1,5 +1,7 @@
 ---
+show: true
 date: 2025-09-26T08:31:47.816Z
+lastmod: 2026-12-29T18:59:48.042Z
 tabTitle: 'Капельница от алкоголя на дому — вызов нарколога, детоксикация и цены | Umbrella Plus'
 title: 'Капельница от алкоголя на дому — вызов нарколога, детоксикация и цены'
 description: Быстрое восстановление — не выходя из дома
@@ -12,7 +14,6 @@ expert: olga
 faq: kapotalkogolya
 interestingArticleName: Скорая помощь или нарколог на дом — в каких ситуациях звонить 103
 interestingArticleLink: 'https://umbrella-plus.com.ua/blog/skoraya-pomoshch-ili-narkolog-na-dom/'
-show: true
 ---
 
 ## Капельница от алкоголя на дому — вызов нарколога, детоксикация и цены
