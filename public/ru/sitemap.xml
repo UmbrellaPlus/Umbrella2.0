@@ -1635,6 +1635,19 @@
     <loc>http://localhost:1313/kharkiv/kapelnica_ot_alkogola_kharkiv/</loc>
     <lastmod>2026-10-22T09:05:46+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/services/lechenie-jenskogo-alkogolizma-umbrellaplus/</loc>
+    <lastmod>2025-03-11T13:23:46+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="http://localhost:1313/services/lechenie-jenskogo-alkogolizma-umbrellaplus/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk"
+                href="http://localhost:1313/uk/services/lechenie-jenskogo-alkogolizma-umbrellaplus-ua/"
+                />
+  </url><url>
     <loc>http://localhost:1313/services/vivod-iz-zapoia-na-domy-umbrellaplus/</loc>
     <lastmod>2025-03-11T13:17:04+00:00</lastmod>
   </url><url>
@@ -3779,8 +3792,6 @@
     <loc>http://localhost:1313/kamianske/lechenie-alkogolizma-kamenskoe/</loc>
   </url><url>
     <loc>http://localhost:1313/services/lechenie-alk-y-voenih/</loc>
-  </url><url>
-    <loc>http://localhost:1313/services/lechenie-jenskogo-alkogolizma-umbrellaplus/</loc>
   </url><url>
     <loc>http://localhost:1313/zaporozie/lechenie-jenskogo-alkogolizma-zp/</loc>
   </url><url>
