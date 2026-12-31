@@ -73,7 +73,7 @@ defaultContentLanguageInSubdir = false
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
                             name = 'Вывод из запоя на дому'
-                            pageRef = '/services/Vivod-iz-zapoia-UmbrellaPlus'
+                            pageRef = '/services/content/Vivod-iz-zapoia-na-domy-UmbrellaPlus'
                             weight = 10
                             parent = 'services-doctor'
                         [[languages.ru.menus.main]]
@@ -125,7 +125,7 @@ defaultContentLanguageInSubdir = false
                         identifier = 'services-alk'
                         [[languages.ru.menus.main]]
                             name = 'Помощь при мужском алкоголизме'
-                            pageRef = '/services/lechenie-alkogolizma'
+                            pageRef = '/services/lechenie-muzhskogo-alkogolizma'
                             weight = 10
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
@@ -145,8 +145,13 @@ defaultContentLanguageInSubdir = false
                             parent = 'services-alk'
                         [[languages.ru.menus.main]]
                             name = 'Лечение алкоголизма стационар'
-                            pageRef = '/services/lechenie-alkogolizma'
+                            pageRef = '/services/lechenie-alkogolizma-v-stacionare'
                             weight = 50
+                            parent = 'services-alk'
+                        [[languages.ru.menus.main]]
+                            name = 'Лечение алкоголизма на дому'
+                            pageRef = '/services/lechenie-alkogolizma-na-domu'
+                            weight = 60
                             parent = 'services-alk'
     # ЛЕЧЕНИЕ НАРКОМАНИИ
                     [[languages.ru.menus.main]]
@@ -473,7 +478,7 @@ defaultContentLanguageInSubdir = false
         locate = 'uk-UA'
         label = 'UA'
         weight = 20
-# ПОСЛГУИ
+# ПОСЛУГИ
             [[languages.uk.menus.main]]
                 name = 'Послуги'
                 weight = 10
@@ -544,7 +549,7 @@ defaultContentLanguageInSubdir = false
                     identifier = 'services-alk'
                     [[languages.uk.menus.main]]
                         name = 'Допомога при чоловічому алкоголізмі'
-                        pageRef = '/services/lechenie-alkogolizma-ua'
+                        pageRef = '/services/likuvannia-cholovichoho-alkoholizmu'
                         weight = 10
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
@@ -564,10 +569,14 @@ defaultContentLanguageInSubdir = false
                         parent = 'services-alk'
                     [[languages.uk.menus.main]]
                         name = 'Стаціонарне лікування алкоголізму'
-                        pageRef = '/services/lechenie-alkogolizma-ua'
+                        pageRef = '/services/likuvannia-alkoholizmu-v-statsionari'
                         weight = 50
                         parent = 'services-alk'
-
+                    [[languages.uk.menus.main]]
+                        name = 'Лікування алкоголізму на дому'
+                        pageRef = '/services/likuvannia-alkoholizmu-na-domu'
+                        weight = 60
+                        parent = 'services-alk'
                 # ЛІКУВАННЯ НАРКОЗАЛЕЖНОСТІ
                 [[languages.uk.menus.main]]
                     name = 'Лікування наркозалежності'

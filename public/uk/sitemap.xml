@@ -3761,11 +3761,35 @@
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/services-otryenya/</loc>
   </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services/likuvannia-alkoholizmu-v-statsionari/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://umbrella-plus.com.ua/services/lechenie-alkogolizma-v-stacionare/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk"
+                href="https://umbrella-plus.com.ua/uk/services/likuvannia-alkoholizmu-v-statsionari/"
+                />
+  </url><url>
     <loc>https://umbrella-plus.com.ua/uk/dnepr/lechenie-alkogolizma-dnepr-ua/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/kiev/likyvania-alkogolizmy-kiev/</loc>
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/lviv/lechenie-alkogolizma-ua/</loc>
+  </url><url>
+    <loc>https://umbrella-plus.com.ua/uk/services/likuvannia-alkoholizmu-na-domu/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="https://umbrella-plus.com.ua/services/lechenie-alkogolizma-na-domu/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="uk"
+                href="https://umbrella-plus.com.ua/uk/services/likuvannia-alkoholizmu-na-domu/"
+                />
   </url><url>
     <loc>https://umbrella-plus.com.ua/uk/zaporozie/</loc>
     <xhtml:link
